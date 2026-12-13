@@ -1,0 +1,2 @@
+# Zindi Underwater Vessel Noise Challenge — research write-up code
+Team: hoka_ai. Pipeline for estimating the added-vessel noise share from unlabelled background recordings using synthetic mixtures. See the write-up PDF submitted via Zindi for method, results and limitations. Run order: eda.py (inspect data), train_synth.py (build synthetic mixtures and train), estimate.py (predict test shares), calibrate.py (prior shrinkage calibration), validate.py (format checks). Dependencies: Python 3, pandas, NumPy, LightGBM.
